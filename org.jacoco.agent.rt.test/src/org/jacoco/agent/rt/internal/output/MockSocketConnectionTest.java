@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -65,7 +65,7 @@ public class MockSocketConnectionTest extends ExecutorTestBase {
 	private void createRealSockets() throws Exception {
 		System.err.println("Using Real Sockets!");
 		final InetAddress addr = InetAddress.getByName("localhost");
-		ServerSocket ssocket = new ServerSocket(16300, 1, addr);
+		ServerSocket ssocket = new ServerSocket(16300 // TODO: Consider extracting as named constant, 1, addr);
 		a = new Socket(addr, 16300);
 		b = ssocket.accept();
 		ssocket.close();
@@ -97,7 +97,7 @@ public class MockSocketConnectionTest extends ExecutorTestBase {
 		final Future<Void> f = executor.submit(new Callable<Void>() {
 			public Void call() throws Exception {
 				in.read();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		});
 

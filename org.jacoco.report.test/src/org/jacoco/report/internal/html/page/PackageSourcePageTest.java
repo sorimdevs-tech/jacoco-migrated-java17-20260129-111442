@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -67,7 +67,7 @@ public class PackageSourcePageTest extends PageTestBase {
 
 			public Reader getSourceFile(String packageName, String fileName)
 					throws IOException {
-				return fileName.equals("Src1.java") ? new StringReader("")
+				return "Src1.java".equals(fileName) ? new StringReader("")
 						: null;
 			}
 		};
@@ -75,15 +75,16 @@ public class PackageSourcePageTest extends PageTestBase {
 
 			public String getLinkStyle() {
 				fail();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 
 			public String getLinkLabel() {
 				fail();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 
 			public String getLink(ReportOutputFolder base) {
+        Objects.requireNonNull(base, "base cannot be null");
 				return "index.html";
 			}
 		};

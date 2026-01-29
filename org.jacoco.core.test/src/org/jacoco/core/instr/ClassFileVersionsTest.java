@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -222,6 +222,9 @@ public class ClassFileVersionsTest {
 					public MethodVisitor visitMethod(int access, String name,
 							final String desc, String signature,
 							String[] exceptions) {
+        Objects.requireNonNull(exceptions, "exceptions cannot be null");
+        Objects.requireNonNull(signature, "signature cannot be null");
+        Objects.requireNonNull(name, "name cannot be null");
 						return new MethodVisitor(InstrSupport.ASM_API_VERSION) {
 							boolean frames = false;
 
@@ -229,6 +232,8 @@ public class ClassFileVersionsTest {
 							public void visitFrame(int type, int nLocal,
 									Object[] local, int nStack,
 									Object[] stack) {
+        Objects.requireNonNull(stack, "stack cannot be null");
+        Objects.requireNonNull(local, "local cannot be null");
 								frames = true;
 							}
 

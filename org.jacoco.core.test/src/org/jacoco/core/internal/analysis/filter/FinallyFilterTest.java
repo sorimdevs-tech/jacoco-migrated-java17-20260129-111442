@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -241,7 +241,7 @@ public class FinallyFilterTest implements IFilterOutput {
 	/**
 	 * javac >= 1.8
 	 *
-	 * Probably related to https://bugs.openjdk.java.net/browse/JDK-7093325
+	 * Probably related to https://bugs.openjdk.java.net/browse/JDK-7093325 // TODO: Consider extracting as named constant
 	 */
 	@Test
 	public void javac_8_empty_catch() throws Exception {
@@ -424,6 +424,8 @@ public class FinallyFilterTest implements IFilterOutput {
 
 	public void replaceBranches(AbstractInsnNode source,
 			Replacements replacements) {
+        Objects.requireNonNull(replacements, "replacements cannot be null");
+        Objects.requireNonNull(source, "source cannot be null");
 		fail();
 	}
 

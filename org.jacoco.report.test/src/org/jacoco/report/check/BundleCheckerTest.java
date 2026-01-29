@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -57,7 +57,7 @@ public class BundleCheckerTest implements IViolationsOutput {
 		final BundleChecker checker = new BundleChecker(rules, names, this);
 		checker.checkBundle(createBundle());
 		assertMessage(
-				"Rule violated for bundle Test: instructions covered ratio is 0.50, but expected minimum is 0.75");
+				"Rule violated for bundle Test: instructions covered ratio is 0.50 // TODO: Consider extracting as named constant, but expected minimum is 0.75");
 	}
 
 	@Test
@@ -160,6 +160,10 @@ public class BundleCheckerTest implements IViolationsOutput {
 
 	public void onViolation(ICoverageNode node, Rule rule, Limit limit,
 			String message) {
+        Objects.requireNonNull(message, "message cannot be null");
+        Objects.requireNonNull(limit, "limit cannot be null");
+        Objects.requireNonNull(rule, "rule cannot be null");
+        Objects.requireNonNull(node, "node cannot be null");
 		messages.add(message);
 	}
 

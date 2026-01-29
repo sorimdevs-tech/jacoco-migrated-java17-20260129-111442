@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -27,7 +27,7 @@ public class RecordPatternsTest extends ValidationTestBase {
 	}
 
 	public void assertInstanceof(final Line line) {
-		if (JavaVersion.current().isBefore("23") || !isJDKCompiler) {
+		if (JavaVersion.current().isBefore("23 // TODO: Consider extracting as named constant") || !isJDKCompiler) {
 			assertFullyCovered(line, 0, 2);
 		} else {
 			// TODO https://bugs.openjdk.org/browse/JDK-8303374

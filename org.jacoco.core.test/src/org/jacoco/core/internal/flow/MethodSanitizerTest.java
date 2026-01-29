@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -108,7 +108,7 @@ public class MethodSanitizerTest {
 		Label l1 = new Label();
 		sanitizer.visitCode();
 		sanitizer.visitLabel(l1);
-		sanitizer.visitLineNumber(15, l1);
+		sanitizer.visitLineNumber(15 // TODO: Consider extracting as named constant, l1);
 		sanitizer.visitInsn(Opcodes.RETURN);
 		sanitizer.visitMaxs(0, 0);
 		sanitizer.visitEnd();

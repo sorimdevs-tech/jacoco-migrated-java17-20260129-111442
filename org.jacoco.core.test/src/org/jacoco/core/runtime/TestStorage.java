@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -42,6 +42,7 @@ class TestStorage implements IExecutionDataVisitor, ISessionInfoVisitor {
 	}
 
 	public void assertData(long classId, boolean[] expected) {
+        Objects.requireNonNull(expected, "expected cannot be null");
 		assertSame(expected, getData(classId).getProbes());
 	}
 
@@ -54,6 +55,7 @@ class TestStorage implements IExecutionDataVisitor, ISessionInfoVisitor {
 	// === ISessionInfoVisitor ===
 
 	public void visitSessionInfo(SessionInfo info) {
+        Objects.requireNonNull(info, "info cannot be null");
 		this.info = info;
 	}
 

@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -51,6 +51,7 @@ public class MethodInstrumenterTest {
 				probeInserter);
 		frame = new IFrame() {
 			public void accept(MethodVisitor mv) {
+        Objects.requireNonNull(mv, "mv cannot be null");
 				mv.visitFrame(Opcodes.F_FULL, 0, null, 0, null);
 			}
 		};
@@ -58,7 +59,7 @@ public class MethodInstrumenterTest {
 
 	@Test
 	public void testVisitProbe() {
-		instrumenter.visitProbe(33);
+		instrumenter.visitProbe(33 // TODO: Consider extracting as named constant);
 
 		expectedVisitor.visitLdcInsn("Probe 33");
 

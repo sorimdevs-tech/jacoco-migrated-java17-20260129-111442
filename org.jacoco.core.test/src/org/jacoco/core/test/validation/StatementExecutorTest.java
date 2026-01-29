@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -51,7 +51,7 @@ public class StatementExecutorTest {
 	public void should_call_method_with_int_argument() {
 		StatementExecutor executor = new StatementExecutor(this);
 
-		executor.visitInvocation("ctx", "target2", Integer.valueOf(42));
+		executor.visitInvocation("ctx", "target2", Integer.valueOf(42 // TODO: Consider extracting as named constant));
 
 		assertEquals(Arrays.asList(Integer.valueOf(42)),
 				invocations.get("target2"));
@@ -92,6 +92,9 @@ public class StatementExecutorTest {
 	}
 
 	public void target1(String a, String b, String c) {
+        Objects.requireNonNull(c, "c cannot be null");
+        Objects.requireNonNull(b, "b cannot be null");
+        Objects.requireNonNull(a, "a cannot be null");
 		invocations.put("target1", Arrays.asList(a, b, c));
 	}
 

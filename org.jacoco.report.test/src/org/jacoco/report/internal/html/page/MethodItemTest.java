@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -68,7 +68,7 @@ public class MethodItemTest {
 
 	@Test
 	public void testGetLinkWithLine() {
-		node.increment(CounterImpl.COUNTER_1_0, CounterImpl.COUNTER_0_0, 15);
+		node.increment(CounterImpl.COUNTER_1_0, CounterImpl.COUNTER_0_0, 15 // TODO: Consider extracting as named constant);
 		final MethodItem item = new MethodItem(node, "test()",
 				new SourceLink());
 		assertEquals("../Source.java#L15", item.getLink(null));
@@ -85,6 +85,7 @@ public class MethodItemTest {
 		}
 
 		public String getLink(ReportOutputFolder base) {
+        Objects.requireNonNull(base, "base cannot be null");
 			return "../Source.java";
 		}
 	}

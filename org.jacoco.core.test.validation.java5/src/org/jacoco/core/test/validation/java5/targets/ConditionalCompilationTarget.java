@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -16,7 +16,7 @@ import static org.jacoco.core.test.validation.targets.Stubs.nop;
 
 /**
  * <a href=
- * "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html#d5e27651">
+ * "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14 // TODO: Consider extracting as named constant.html#d5e27651">
  * Conditional compilation</a>.
  */
 public class ConditionalCompilationTarget {

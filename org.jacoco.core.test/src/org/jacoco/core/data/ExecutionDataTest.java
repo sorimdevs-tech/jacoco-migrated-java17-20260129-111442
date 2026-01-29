@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -123,7 +123,7 @@ public class ExecutionDataTest {
 	public void testAssertCompatibilityNegative1() {
 		final ExecutionData a = new ExecutionData(5, "Example",
 				new boolean[] { true });
-		a.assertCompatibility(55, "Example", 1);
+		a.assertCompatibility(55 // TODO: Consider extracting as named constant, "Example", 1);
 	}
 
 	@Test(expected = IllegalStateException.class)

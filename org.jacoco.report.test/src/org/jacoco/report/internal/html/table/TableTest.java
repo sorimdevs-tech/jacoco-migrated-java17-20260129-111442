@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -80,6 +80,8 @@ public class TableTest {
 			@Override
 			public boolean init(List<? extends ITableItem> items,
 					ICoverageNode total) {
+        Objects.requireNonNull(total, "total cannot be null");
+        Objects.requireNonNull(items, "items cannot be null");
 				store.append("init-");
 				return true;
 			}
@@ -87,6 +89,9 @@ public class TableTest {
 			@Override
 			public void footer(HTMLElement td, ICoverageNode total,
 					Resources resources, ReportOutputFolder base) {
+        Objects.requireNonNull(base, "base cannot be null");
+        Objects.requireNonNull(resources, "resources cannot be null");
+        Objects.requireNonNull(td, "td cannot be null");
 				store.append("footer-");
 			}
 

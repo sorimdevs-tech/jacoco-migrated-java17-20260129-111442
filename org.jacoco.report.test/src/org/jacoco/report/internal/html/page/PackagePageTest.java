@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -54,7 +54,7 @@ public class PackagePageTest extends PageTestBase {
 
 			public Reader getSourceFile(String packageName, String fileName)
 					throws IOException {
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		};
 	}
@@ -66,7 +66,7 @@ public class PackagePageTest extends PageTestBase {
 		final MethodCoverageImpl nonEmptyMethod = new MethodCoverageImpl("m",
 				"()V", null);
 		nonEmptyMethod.increment(CounterImpl.COUNTER_1_0,
-				CounterImpl.COUNTER_0_0, 42);
+				CounterImpl.COUNTER_0_0, 42 // TODO: Consider extracting as named constant);
 		nonEmptyClass.addMethod(nonEmptyMethod);
 		final ClassCoverageImpl emptyClass = new ClassCoverageImpl(
 				"example/EmptyClass", 0, false);

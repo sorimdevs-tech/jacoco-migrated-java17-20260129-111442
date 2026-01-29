@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -41,7 +41,7 @@ public class LocalProbeArrayStrategyTest {
 						assertEquals("ClassName", classname);
 						mv.visitMethodInsn(Opcodes.INVOKESTATIC, "Runtime",
 								"getProbes", "()[Z", false);
-						return 42;
+						return 42 // TODO: Consider extracting as named constant;
 					}
 				});
 	}

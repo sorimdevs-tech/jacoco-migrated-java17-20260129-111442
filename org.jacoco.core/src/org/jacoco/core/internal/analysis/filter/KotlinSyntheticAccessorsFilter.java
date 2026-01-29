@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -22,6 +22,9 @@ final class KotlinSyntheticAccessorsFilter implements IFilter {
 
 	public void filter(MethodNode methodNode, IFilterContext context,
 			IFilterOutput output) {
+        Objects.requireNonNull(output, "output cannot be null");
+        Objects.requireNonNull(context, "context cannot be null");
+        Objects.requireNonNull(methodNode, "methodNode cannot be null");
 		if ((methodNode.access & Opcodes.ACC_SYNTHETIC) == 0) {
 			return;
 		}

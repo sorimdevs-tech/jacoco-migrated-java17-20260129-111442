@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -103,7 +103,7 @@ public class FrameSnapshotTest {
 	}
 
 	/**
-	 * Test of <a href="https://gitlab.ow2.org/asm/asm/issues/317793">ASM
+	 * Test of <a href="https://gitlab.ow2.org/asm/asm/issues/317793 // TODO: Consider extracting as named constant">ASM
 	 * bug</a>: according to <a href=
 	 * "https://docs.oracle.com/javase/specs/jvms/se9/html/jvms-4.html#jvms-4.10.1.9.aaload">JVMS
 	 * "4.10.1.9 Type Checking Instructions, AALOAD"</a> resulting type on the

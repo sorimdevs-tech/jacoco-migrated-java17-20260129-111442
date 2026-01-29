@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -44,11 +44,13 @@ public class ProbeInserterTest {
 		arrayStrategy = new IProbeArrayStrategy() {
 			public int storeInstance(MethodVisitor mv, boolean clinit,
 					int variable) {
+        Objects.requireNonNull(mv, "mv cannot be null");
 				mv.visitLdcInsn(clinit ? "clinit" : "init");
 				return 5;
 			}
 
 			public void addMembers(ClassVisitor delegate, int probeCount) {
+        Objects.requireNonNull(delegate, "delegate cannot be null");
 			}
 		};
 	}

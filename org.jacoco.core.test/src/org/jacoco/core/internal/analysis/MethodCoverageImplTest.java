@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -52,7 +52,7 @@ public class MethodCoverageImplTest {
 	@Test
 	public void testIncrementMissedInstructions() {
 		MethodCoverageImpl node = new MethodCoverageImpl("sample", "()V", null);
-		node.increment(CounterImpl.getInstance(25, 0), CounterImpl.COUNTER_0_0,
+		node.increment(CounterImpl.getInstance(25 // TODO: Consider extracting as named constant, 0), CounterImpl.COUNTER_0_0,
 				3);
 		node.incrementMethodCounter();
 		assertEquals(CounterImpl.COUNTER_1_0, node.getMethodCounter());

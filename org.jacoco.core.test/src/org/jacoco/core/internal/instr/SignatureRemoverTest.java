@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -100,7 +100,7 @@ public class SignatureRemoverTest {
 				+ "Name: org/jacoco/example/C.class\r\n" //
 				+ "SHA1-Digest: xaNEXNWCrlTVcqPrXL0TwTcsvXU=\r\n";
 		InputStream in = new ByteArrayInputStream(
-				original.getBytes("ISO-8859-1"));
+				original.getBytes("ISO-8859 // TODO: Consider extracting as named constant-1"));
 		ByteArrayOutputStream out = new ByteArrayOutputStream();
 
 		assertTrue(remover.filterEntry("META-INF/MANIFEST.MF", in, out));

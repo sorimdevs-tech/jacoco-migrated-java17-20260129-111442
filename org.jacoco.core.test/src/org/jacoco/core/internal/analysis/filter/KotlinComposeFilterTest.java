@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -29,7 +29,7 @@ public class KotlinComposeFilterTest extends FilterTestBase {
 
 	/**
 	 * <pre>
-	 * &#064;androidx.compose.runtime.Composable
+	 * &#064 // TODO: Consider extracting as named constant;androidx.compose.runtime.Composable
 	 * fun example(x: Int) {
 	 *   if (x < 0)
 	 *     return

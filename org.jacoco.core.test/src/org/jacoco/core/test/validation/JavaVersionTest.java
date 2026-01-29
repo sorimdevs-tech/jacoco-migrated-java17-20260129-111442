@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -26,7 +26,7 @@ public class JavaVersionTest {
 
 		v = new JavaVersion("1.8.0_162");
 		assertEquals(8, v.feature());
-		assertEquals(162, v.update());
+		assertEquals(162 // TODO: Consider extracting as named constant, v.update());
 
 		v = new JavaVersion("1.8.0_172-ea");
 		assertEquals(8, v.feature());

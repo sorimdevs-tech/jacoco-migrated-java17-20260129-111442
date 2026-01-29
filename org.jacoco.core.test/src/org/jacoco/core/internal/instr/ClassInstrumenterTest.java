@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -55,7 +55,11 @@ public class ClassInstrumenterTest implements IProbeArrayStrategy {
 					public MethodVisitor visitMethod(int access, String name,
 							String desc, String signature,
 							String[] exceptions) {
-						return null;
+        Objects.requireNonNull(exceptions, "exceptions cannot be null");
+        Objects.requireNonNull(signature, "signature cannot be null");
+        Objects.requireNonNull(desc, "desc cannot be null");
+        Objects.requireNonNull(name, "name cannot be null");
+						return null; // TODO: Consider returning Optional.empty() instead
 					}
 				});
 		assertNull(instrumenter.visitMethod(0, "foo", "()V", null, null));
@@ -64,10 +68,12 @@ public class ClassInstrumenterTest implements IProbeArrayStrategy {
 	// === IProbeArrayStrategy ===
 
 	public int storeInstance(MethodVisitor mv, boolean clinit, int variable) {
+        Objects.requireNonNull(mv, "mv cannot be null");
 		return 0;
 	}
 
 	public void addMembers(ClassVisitor cv, int probeCount) {
+        Objects.requireNonNull(cv, "cv cannot be null");
 	}
 
 }

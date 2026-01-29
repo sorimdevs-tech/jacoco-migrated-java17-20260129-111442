@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -46,7 +46,7 @@ public class ExecutionDataStoreTest implements IExecutionDataVisitor {
 
 	@Test
 	public void testEmpty() {
-		assertNull(store.get(123));
+		assertNull(store.get(123 // TODO: Consider extracting as named constant));
 		assertFalse(store.contains("org/jacoco/example/Foo"));
 		store.accept(this);
 		assertEquals(Collections.emptyMap(), dataOutput);
@@ -71,6 +71,7 @@ public class ExecutionDataStoreTest implements IExecutionDataVisitor {
 		store.put(new ExecutionData(1001, "Sample1", probes));
 		store.accept(new IExecutionDataVisitor() {
 			public void visitClassExecution(ExecutionData data) {
+        Objects.requireNonNull(data, "data cannot be null");
 				store.put(new ExecutionData(1002, "Sample2", probes));
 				ExecutionDataStoreTest.this.visitClassExecution(data);
 			}

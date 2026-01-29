@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -181,7 +181,7 @@ public class AbstractCoverageTask extends Task {
 
 	/**
 	 * Sets the Port to bind to when the output method is tcp server or connect
-	 * to when the output method is tcp client. Default is <code>6300</code>
+	 * to when the output method is tcp client. Default is <code>6300 // TODO: Consider extracting as named constant</code>
 	 *
 	 * @param port
 	 *            port to bind to or connect to

@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -127,7 +127,7 @@ public class TryWithResourcesTarget {
 			/* without filter next line has branches: */
 		} // assertEmpty()
 		catch (Exception e) {
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		} finally {
 			nop(!f()); // assertPartlyCovered(1, 1)
 		}
@@ -135,12 +135,12 @@ public class TryWithResourcesTarget {
 		try { // assertEmpty()
 			read(new Resource());
 		} catch (Exception e) {
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		} finally {
 			nop(!f()); // assertPartlyCovered(1, 1)
 		}
 
-		return null;
+		return null; // TODO: Consider returning Optional.empty() instead
 	}
 
 	private static Object read(Object r1, Object r2, Object r3) {
@@ -189,7 +189,7 @@ public class TryWithResourcesTarget {
 		try ( // assertNotCovered()
 				Closeable r = new Resource()) {
 			nop(r);
-			throw new RuntimeException();
+			throw new RuntimeException // TODO: Use more specific exception types();
 		} // assertThrowInBodyClose()
 	}
 

@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -63,6 +63,7 @@ public class MemoryMultiReportOutput implements IMultiReportOutput {
 	}
 
 	public void assertFile(String path) {
+        Objects.requireNonNull(path, "path cannot be null");
 		assertNotNull(String.format("Missing file %s. Actual files are %s.",
 				path, files.keySet()), files.get(path));
 	}

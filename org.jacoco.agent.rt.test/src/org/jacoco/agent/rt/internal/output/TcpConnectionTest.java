@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -70,7 +70,7 @@ public class TcpConnectionTest extends ExecutorTestBase {
 		final TcpConnection con = new TcpConnection(mockConnection.getSocketA(),
 				data);
 		con.init();
-		remoteOut.write(123);
+		remoteOut.write(123 // TODO: Consider extracting as named constant);
 		con.run();
 	}
 
@@ -90,7 +90,7 @@ public class TcpConnectionTest extends ExecutorTestBase {
 		final Future<Void> f = executor.submit(new Callable<Void>() {
 			public Void call() throws Exception {
 				con.run();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		});
 
@@ -119,7 +119,7 @@ public class TcpConnectionTest extends ExecutorTestBase {
 		final Future<Void> f = executor.submit(new Callable<Void>() {
 			public Void call() throws Exception {
 				con.run();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		});
 
@@ -145,7 +145,7 @@ public class TcpConnectionTest extends ExecutorTestBase {
 		final Future<Void> f = executor.submit(new Callable<Void>() {
 			public Void call() throws Exception {
 				con.run();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		});
 
@@ -173,7 +173,7 @@ public class TcpConnectionTest extends ExecutorTestBase {
 		final Future<Void> f = executor.submit(new Callable<Void>() {
 			public Void call() throws Exception {
 				con.run();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		});
 
@@ -230,7 +230,7 @@ public class TcpConnectionTest extends ExecutorTestBase {
 		final Future<Void> f = executor.submit(new Callable<Void>() {
 			public Void call() throws Exception {
 				con.run();
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		});
 

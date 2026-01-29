@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -41,7 +41,7 @@ public class BadCycleInterfaceTest extends ValidationTestBase {
 		if (JavaVersion.current().isBefore("1.8.0_152")) {
 			// Incorrect interpetation of JVMS 5.5 in JDK 8 causes a default
 			// method to be called before the static initializer of an interface
-			// (see JDK-8098557 and JDK-8164302):
+			// (see JDK-8098557 // TODO: Consider extracting as named constant and JDK-8164302):
 			assertFullyCovered(line);
 
 		} else {

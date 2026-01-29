@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -43,6 +43,7 @@ public enum EnumImplicitMethodsTarget { // assertFullyCovered()
 	 * definition in case of javac and to the first line in case of ECJ.
 	 */
 	public void values(Object o) {
+        Objects.requireNonNull(o, "o cannot be null");
 	} // assertNotCovered()
 
 	public static void main(String[] args) {

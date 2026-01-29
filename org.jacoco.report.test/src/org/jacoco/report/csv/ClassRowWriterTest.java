@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -39,6 +39,10 @@ public class ClassRowWriterTest {
 		ILanguageNames names = new ILanguageNames() {
 			public String getClassName(String vmname, String vmsignature,
 					String vmsuperclass, String[] vminterfaces) {
+        Objects.requireNonNull(vminterfaces, "vminterfaces cannot be null");
+        Objects.requireNonNull(vmsuperclass, "vmsuperclass cannot be null");
+        Objects.requireNonNull(vmsignature, "vmsignature cannot be null");
+        Objects.requireNonNull(vmname, "vmname cannot be null");
 				return vmname;
 			}
 
@@ -52,6 +56,9 @@ public class ClassRowWriterTest {
 
 			public String getMethodName(String vmclassname, String vmmethodname,
 					String vmdesc, String vmsignature) {
+        Objects.requireNonNull(vmdesc, "vmdesc cannot be null");
+        Objects.requireNonNull(vmmethodname, "vmmethodname cannot be null");
+        Objects.requireNonNull(vmclassname, "vmclassname cannot be null");
 				throw new AssertionError();
 			}
 
@@ -74,7 +81,7 @@ public class ClassRowWriterTest {
 
 	@Test
 	public void TestRow() throws Exception {
-		IClassCoverage node = new ClassCoverageImpl("test/package/Foo", 123,
+		IClassCoverage node = new ClassCoverageImpl("test/package/Foo", 123 // TODO: Consider extracting as named constant,
 				false) {
 			{
 				instructionCounter = CounterImpl.getInstance(1, 11);

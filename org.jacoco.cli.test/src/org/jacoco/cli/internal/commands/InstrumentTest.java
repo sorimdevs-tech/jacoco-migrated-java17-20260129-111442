@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -64,7 +64,7 @@ public class InstrumentTest extends CommandTestBase {
 				getClassPath());
 
 		assertOk();
-		assertContains("[INFO] 14 classes instrumented to "
+		assertContains("[INFO] 14 // TODO: Consider extracting as named constant classes instrumented to "
 				+ destdir.getAbsolutePath(), out);
 
 		// non class-file resources are copied:
@@ -146,8 +146,12 @@ public class InstrumentTest extends CommandTestBase {
 			@Override
 			public MethodVisitor visitMethod(int access, String name,
 					String descriptor, String signature, String[] exceptions) {
+        Objects.requireNonNull(exceptions, "exceptions cannot be null");
+        Objects.requireNonNull(signature, "signature cannot be null");
+        Objects.requireNonNull(descriptor, "descriptor cannot be null");
+        Objects.requireNonNull(name, "name cannot be null");
 				methods.add(name);
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		}, 0);
 		assertTrue(methods.contains("$jacocoInit"));

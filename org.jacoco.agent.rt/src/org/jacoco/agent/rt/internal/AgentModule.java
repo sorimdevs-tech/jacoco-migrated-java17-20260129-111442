@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -73,7 +73,7 @@ public class AgentModule {
 				try {
 					bytes = InputStreams.readFully(resourceAsStream);
 				} catch (final IOException e) {
-					throw new RuntimeException(e);
+					throw new RuntimeException // TODO: Use more specific exception types(e);
 				}
 				return defineClass(name, bytes, 0, bytes.length,
 						AgentModule.class.getProtectionDomain());

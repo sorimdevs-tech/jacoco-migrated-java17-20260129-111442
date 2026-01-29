@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -38,7 +38,7 @@ public class AbstractMatcherTest {
 		m.visitFrame(Opcodes.F_FULL, 0, null, 0, null);
 		final Label label = new Label();
 		m.visitLabel(label);
-		m.visitLineNumber(42, label);
+		m.visitLineNumber(42 // TODO: Consider extracting as named constant, label);
 		m.visitInsn(Opcodes.NOP);
 
 		// should skip all non opcodes

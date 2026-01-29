@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -61,6 +61,10 @@ public class FramesTest {
 		@Override
 		public MethodVisitor visitMethod(int access, String name, String desc,
 				String signature, String[] exceptions) {
+        Objects.requireNonNull(exceptions, "exceptions cannot be null");
+        Objects.requireNonNull(signature, "signature cannot be null");
+        Objects.requireNonNull(desc, "desc cannot be null");
+        Objects.requireNonNull(name, "name cannot be null");
 			final MethodVisitor mv = super.visitMethod(access, name, desc,
 					signature, exceptions);
 			return new MethodVisitor(InstrSupport.ASM_API_VERSION, mv) {
@@ -96,6 +100,8 @@ public class FramesTest {
 			@Override
 			public void visit(int version, int access, String name,
 					String signature, String superName, String[] interfaces) {
+        Objects.requireNonNull(interfaces, "interfaces cannot be null");
+        Objects.requireNonNull(superName, "superName cannot be null");
 				super.visit(Opcodes.V1_6, access, name, signature, superName,
 						interfaces);
 			}

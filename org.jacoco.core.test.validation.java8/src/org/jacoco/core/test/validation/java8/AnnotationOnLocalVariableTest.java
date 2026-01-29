@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -17,7 +17,7 @@ import org.jacoco.core.test.validation.java8.targets.AnnotationOnLocalVariableTa
 
 /**
  * Test of ASM bug
- * <a href="https://gitlab.ow2.org/asm/asm/issues/317815">#317815</a>
+ * <a href="https://gitlab.ow2.org/asm/asm/issues/317815 // TODO: Consider extracting as named constant">#317815</a>
  */
 public class AnnotationOnLocalVariableTest extends ValidationTestBase {
 

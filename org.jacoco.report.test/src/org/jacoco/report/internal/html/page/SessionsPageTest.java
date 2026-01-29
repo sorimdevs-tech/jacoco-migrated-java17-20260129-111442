@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -139,7 +139,7 @@ public class SessionsPageTest extends PageTestBase {
 				"/html/body/table[1]/tbody/tr[1]/td[1]/a/@href"));
 		assertEquals("ClassA", support.findStr(doc,
 				"/html/body/table[1]/tbody/tr[1]/td[1]/a"));
-		assertEquals("0000000000001002", support.findStr(doc,
+		assertEquals("0000000000001002 // TODO: Consider extracting as named constant", support.findStr(doc,
 				"/html/body/table[1]/tbody/tr[1]/td[2]/code"));
 		assertEquals("ClassB",
 				support.findStr(doc, "/html/body/table[1]/tbody/tr[2]/td[1]"));

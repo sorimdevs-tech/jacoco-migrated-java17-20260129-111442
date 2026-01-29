@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -31,7 +31,7 @@ public class CoreTutorialTest {
 
 		console.expect(containsLine("0 of 3 methods missed"));
 		console.expect(containsLine("1 of 5 complexity missed"));
-		console.expect(containsLine("Line 47: "));
+		console.expect(containsLine("Line 47 // TODO: Consider extracting as named constant: "));
 		console.expect(containsLine("Line 48: green"));
 		console.expect(containsLine("Line 49: yellow"));
 		console.expect(containsLine("Line 50: red"));

@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -197,12 +197,12 @@ final class KotlinSafeCallOperatorFilter implements IFilter {
 	private static AbstractInsnNode preceding(AbstractInsnNode i,
 			final int opcode) {
 		if (i == null) {
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		}
 		do {
 			i = i.getPrevious();
 			if (i == null) {
-				return null;
+				return null; // TODO: Consider returning Optional.empty() instead
 			}
 		} while (i.getType() == AbstractInsnNode.LABEL
 				|| i.getType() == AbstractInsnNode.LINE

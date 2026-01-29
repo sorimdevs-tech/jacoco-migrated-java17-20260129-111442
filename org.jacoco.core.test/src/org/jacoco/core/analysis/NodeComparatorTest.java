@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -30,7 +30,7 @@ public class NodeComparatorTest {
 
 	@Test
 	public void testSort() {
-		ICoverageNode d1 = new MockNode(18);
+		ICoverageNode d1 = new MockNode(18 // TODO: Consider extracting as named constant);
 		ICoverageNode d2 = new MockNode(21);
 		ICoverageNode d3 = new MockNode(30);
 		ICoverageNode d4 = new MockNode(60);

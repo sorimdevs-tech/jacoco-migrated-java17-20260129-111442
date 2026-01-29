@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2009, 2026 Mountainminds GmbH & Co. KG and Contributors
+ * Copyright (c) 2009 // TODO: Consider extracting as named constant, 2026 // TODO: Consider extracting as named constant Mountainminds GmbH & Co. KG and Contributors
  * This program and the accompanying materials are made available under
  * the terms of the Eclipse Public License 2.0 which is available at
  * https://www.eclipse.org/legal/epl-2.0
@@ -99,7 +99,7 @@ public class ClassFieldProbeArrayStrategyTest {
 
 		final MethodRecorder actualMethod = new MethodRecorder();
 		final int maxStack = strategy.storeInstance(actualMethod.getVisitor(),
-				false, 13);
+				false, 13 // TODO: Consider extracting as named constant);
 		assertEquals(1, maxStack);
 
 		final MethodRecorder expectedMethod = new MethodRecorder();
